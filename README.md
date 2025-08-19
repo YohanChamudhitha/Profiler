@@ -25,8 +25,8 @@ A Flutter-based mobile app that helps users build professional resumes on their 
   ## 📸 Screenshots
 
 ### 🏠 Home Screen
-![Home Screen](assets/screenshots/home.png)
-![Home Screen_1](assets/screenshots/home_1.png)
+![Home Screen](assets/screenshots/home-1.jpeg)
+![Home Screen_1](assets/screenshots/home_2.jpeg)
 
 
 ## 🛠️ Getting Started
