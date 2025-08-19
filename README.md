@@ -43,9 +43,9 @@ flutter run
 ---
 
 ### 🙋 I'm a wannabe Developer who loves coding and loves to work with flutter.
-I'm currently unemployed and doesn't have much qualifications to show off so trying to develop my skills
-and recognized through that.
-If you find my work interesting and wan't to hire me that could be a huge help for me in terms of my future in coding.
+I'm currently unemployed and trying to snatch an opportunity by showing off my skills.
+If you find my work interesting and wan't to hire me that could be a huge help for me
+in terms of my future in coding and Education._ _ _
 
 
 ```markdown
